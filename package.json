@@ -1,0 +1,15 @@
+{
+  "name": "sierra-interactive-mcp-connector",
+  "version": "1.0.0",
+  "description": "Private MCP connector for Sierra Interactive's lead/task/note API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.21.0",
+    "node-fetch": "^2.7.0",
+    "zod": "^3.23.0"
+  }
+}
